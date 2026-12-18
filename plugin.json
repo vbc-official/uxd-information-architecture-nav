@@ -1,0 +1,17 @@
+{
+  "name": "uxd-information-architecture-nav",
+  "displayName": "Clear Information Architecture, Card Sorting, and Navigation Trees (Kiến trúc thông tin rõ ràng, Card Sorting và cây điều hướng sản phẩm)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-information-architecture-nav",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Clear Information Architecture, Card Sorting, and Navigation Trees | Kiến trúc thông tin rõ ràng, Card Sorting và cây điều hướng sản phẩm - Cấu trúc thanh điều hướng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-information-architecture-nav (Kiến trúc thông tin rõ ràng, Card Sorting và cây điều hướng sản phẩm) to my current task",
+    "Validate inputs and checklist for uxd-information-architecture-nav"
+  ]
+}
